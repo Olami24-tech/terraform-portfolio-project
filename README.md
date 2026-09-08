@@ -16,7 +16,8 @@ This project provisions a scalable AWS infrastructure using Terraform.
 
 ## 🧠 Architecture Overview
 
-User → CloudFront → S3 Bucket
+<img width="874" height="765" alt="Next js Architectural Diagram" src="https://github.com/user-attachments/assets/00b6dfc3-87ae-48d7-9f4d-9fc46fbcfcfc" />
+
 
 - CloudFront serves content globally  
 - S3 stores static website files  
